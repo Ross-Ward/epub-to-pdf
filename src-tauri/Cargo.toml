@@ -1,0 +1,16 @@
+[package]
+name = "epub-to-pdf"
+version = "0.1.0"
+edition = "2021"
+description = "Epub To Pdf — Foundry Tools desktop app"
+authors = ["Ross Ward"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+
+[[bin]]
+name = "epub-to-pdf"
+path = "src/main.rs"
